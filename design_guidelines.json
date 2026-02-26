@@ -1,0 +1,152 @@
+{
+  "project_name": "QuizBattle",
+  "theme": "dark",
+  "design_philosophy": {
+    "name": "Cyber-Glitch Arena",
+    "core_values": [
+      "High Energy",
+      "Gamer Aesthetic",
+      "Visual Tension",
+      "Immersive Feedback"
+    ],
+    "description": "A high-octane, retro-futurist interface that blends cyberpunk neon with brutalist typography. It avoids corporate sterility in favor of 'HUD' (Heads Up Display) aesthetics, glitch effects, and deep contrast."
+  },
+  "typography": {
+    "font_family": {
+      "heading": "\"Orbitron\", \"Chakra Petch\", sans-serif",
+      "body": "\"Space Grotesk\", \"JetBrains Mono\", monospace",
+      "accent": "\"Press Start 2P\", cursive"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-black tracking-tighter uppercase",
+      "h2": "text-3xl md:text-5xl font-bold tracking-tight uppercase",
+      "h3": "text-xl md:text-3xl font-bold uppercase",
+      "body": "text-base md:text-lg font-medium",
+      "small": "text-xs md:text-sm font-mono tracking-widest uppercase"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@400;700;900&family=Press+Start+2P&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');"
+    ]
+  },
+  "colors": {
+    "background": {
+      "default": "#050505",
+      "paper": "#0a0a0a",
+      "subtle": "#171717"
+    },
+    "primary": {
+      "default": "#d946ef",
+      "glow": "0 0 20px rgba(217, 70, 239, 0.5)",
+      "text": "#f0abfc"
+    },
+    "secondary": {
+      "default": "#8b5cf6",
+      "glow": "0 0 20px rgba(139, 92, 246, 0.5)",
+      "text": "#a78bfa"
+    },
+    "accent": {
+      "neon_green": "#00ff41",
+      "neon_cyan": "#00f3ff",
+      "neon_pink": "#ff00ff"
+    },
+    "status": {
+      "success": "#22c55e",
+      "error": "#ef4444",
+      "warning": "#eab308"
+    },
+    "gradients": {
+      "hero": "linear-gradient(135deg, #050505 0%, #1a0b2e 100%)",
+      "card": "linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%)",
+      "glow_border": "linear-gradient(90deg, #d946ef, #8b5cf6, #00f3ff)"
+    }
+  },
+  "ui_components": {
+    "buttons": {
+      "primary": "relative overflow-hidden bg-primary text-black font-black uppercase tracking-widest px-8 py-4 clip-path-polygon hover:bg-primary/90 active:scale-95 transition-all duration-200 shadow-[0_0_20px_rgba(217,70,239,0.4)]",
+      "secondary": "border-2 border-secondary text-secondary font-bold uppercase tracking-widest px-8 py-4 hover:bg-secondary/10 active:scale-95 transition-all duration-200",
+      "ghost": "text-gray-400 hover:text-white uppercase tracking-wider font-mono text-sm hover:bg-white/5 px-4 py-2 rounded-none transition-colors"
+    },
+    "cards": {
+      "base": "bg-black/40 backdrop-blur-md border border-white/10 p-6 relative overflow-hidden group",
+      "interactive": "hover:border-primary/50 transition-colors duration-300 cursor-pointer",
+      "hud_corners": "before:absolute before:top-0 before:left-0 before:w-2 before:h-2 before:bg-white/50 before:content-[''] after:absolute after:bottom-0 after:right-0 after:w-2 after:h-2 after:bg-white/50 after:content-['']"
+    },
+    "inputs": {
+      "base": "bg-black/50 border-2 border-white/10 text-xl font-mono text-white placeholder:text-white/20 focus:border-primary focus:ring-0 focus:outline-none p-4 w-full transition-all duration-300 uppercase tracking-wider text-center"
+    }
+  },
+  "layout_strategies": {
+    "grid_system": "Use CSS Grid with asymmetric columns. Avoid perfect centering. Use 'Bento' grids for dashboard stats.",
+    "spacing": "Generous padding (p-8, p-12). Use 'gap-8' for breathing room.",
+    "z_index": {
+      "background": -1,
+      "content": 10,
+      "overlays": 50,
+      "modals": 100,
+      "toasts": 9999
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": {
+        "type": "spring",
+        "stiffness": 300,
+        "damping": 30
+      },
+      "page_enter": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "exit": { "opacity": 0, "y": -20 }
+      }
+    }
+  },
+  "assets": {
+    "icons_library": "lucide-react",
+    "backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1762278804729-13d330fad71a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG5lb24lMjBjeWJlcnB1bmslMjBiYWNrZ3JvdW5kJTIwZGFya3xlbnwwfHx8fDE3NzIxMzM4OTN8MA&ixlib=rb-4.1.0&q=85",
+        "category": "hero_bg",
+        "desc": "Abstract purple/pink streaks"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762009365851-c5b5b1aae3b9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMG5lb24lMjBjeWJlcnB1bmslMjBiYWNrZ3JvdW5kJTIwZGFya3xlbnwwfHx8fDE3NzIxMzM4OTN8MA&ixlib=rb-4.1.0&q=85",
+        "category": "pattern_bg",
+        "desc": "Glowing squares grid"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758979616631-d425001a1f2d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwxfHwzZCUyMGdlb21ldHJpYyUyMGFic3RyYWN0JTIwc2hhcGVzJTIwZ2xvd2luZ3xlbnwwfHx8fDE3NzIxMzM4OTR8MA&ixlib=rb-4.1.0&q=85",
+        "category": "3d_element",
+        "desc": "Dark cubes purple light"
+      },
+      {
+        "url": "https://images.pexels.com/photos/2091399/pexels-photo-2091399.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "avatar_default",
+        "desc": "Neon LED mask"
+      }
+    ]
+  },
+  "universal_guidelines": [
+    "NEVER use default boring shadcn cards. Customize them with border-white/10 and backdrop-blur.",
+    "ALWAYS add `data-testid` to interactive elements.",
+    "Use 'Chakra Petch' for all headers to give that mecha/anime feel.",
+    "Use 'Space Grotesk' for body text for readability with a tech vibe.",
+    "Buttons should have uppercase text and tracking-widest.",
+    "Input fields for PIN codes should be massive (text-4xl or text-6xl).",
+    "Use a global background noise texture or grid overlay.",
+    "Game timer must be prominent and panic-inducing (change color as it depletes).",
+    "Host panel should look like a command center (high density, dark)."
+  ],
+  "instructions_to_main_agent": {
+    "setup": [
+      "Add Google Fonts to index.css immediately.",
+      "Install `framer-motion` and `canvas-confetti`.",
+      "Update tailwind.config.js to extend colors and font families."
+    ],
+    "components": [
+      "Create a reusable `GlitchText` component for headers.",
+      "Create a `GameCard` component with the HUD corner styles.",
+      "Use `AnimatePresence` for smooth page transitions."
+    ]
+  }
+}
